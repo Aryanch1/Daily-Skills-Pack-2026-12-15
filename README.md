@@ -68,3 +68,5 @@ Fifty new skills, organised in five themed groups of ten. Built from current tre
 - `/family-subscription-owner-map` - Family Subscription Owner Map: Maps family subscriptions the user lists to the person who owns or pays for each, flagging any subscription with no owner named.
 - `/phishing-call-debrief-writer` - Phishing Call Debrief Writer: Writes a debrief after a suspicious call from details the user supplies, recording what was claimed and what to verify through official channels.
 - `/daily-skills-help-6` - Daily Skills Help 6: Lists every command in the 2026-12-15 fifty skill pack grouped by theme, with one line per skill, so the user can find the right skill fast.
+
+A Claude skill by Aryanmouli Cherupalli.
